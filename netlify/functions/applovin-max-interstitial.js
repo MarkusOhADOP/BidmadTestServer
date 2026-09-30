@@ -8,7 +8,7 @@ export const handler = async () => {
       command: "ok",
       isFBB: "N",
       status: "200",
-      type: "full",
+      type: "interstitial",
       ads: {
         "a1b2c3d4-0014-4000-8000-applovinmxfull": {
           adcode:
