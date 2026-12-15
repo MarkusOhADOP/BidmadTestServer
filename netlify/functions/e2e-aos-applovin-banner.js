@@ -10,7 +10,7 @@ export const handler = async () => ({
   "ads": {
     "e2e-aos-applovin-banner": {
       "adcode": "XdnXU3f54cTAyFTQyu2k6zU78GyvMWhDJF7BIlJ2Ms94r3CRiveA_ewD-2fGbkSHO5H0tTS_pfoo7XAMmfFNBK",
-      "pubid": "89804e12727f9fb5",
+      "pubid": "402b6d8a8e60f7ed",
       "passback": "",
       "adtype": "b45c4d16-fa13-11e9-9e1d-02c31b446301",
       "advidx": "b45c4d16-fa13-11e9-9e1d-02c31b446301",
